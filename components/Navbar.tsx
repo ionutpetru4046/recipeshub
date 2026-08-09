@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, type Variants } from "framer-motion";
 import { Heart, Menu, X, ChefHat, ArrowRight } from "lucide-react";
 import { getFavoriteIds } from "@/lib/favorites";
 
@@ -14,7 +14,7 @@ const links = [
   { href: "/about", label: "About" },
 ];
 
-const navContainer = {
+const navContainer: Variants = {
   hidden: {},
   visible: {
     transition: {
@@ -23,7 +23,7 @@ const navContainer = {
   },
 };
 
-const navItem = {
+const navItem: Variants = {
   hidden: {
     opacity: 0,
     y: -10,
@@ -38,7 +38,7 @@ const navItem = {
   },
 };
 
-const mobileMenu = {
+const mobileMenu: Variants = {
   hidden: {
     opacity: 0,
     height: 0,
@@ -61,7 +61,7 @@ const mobileMenu = {
   },
 };
 
-const mobileItem = {
+const mobileItem: Variants = {
   hidden: {
     opacity: 0,
     x: -20,
