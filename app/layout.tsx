@@ -3,6 +3,7 @@ import { Playfair_Display, DM_Sans } from "next/font/google";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import "./globals.css";
+import PricingSection from "@/components/pricing/PricingSection";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col bg-cream font-sans text-stone-900">
         <Navbar />
         <main className="flex-1">{children}</main>
+        <PricingSection />
         <Footer />
       </body>
     </html>
