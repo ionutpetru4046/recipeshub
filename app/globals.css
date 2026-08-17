@@ -31,11 +31,6 @@ body {
   background-color: color-mix(in srgb, var(--brand) 25%, transparent);
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
